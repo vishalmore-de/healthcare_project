@@ -1,0 +1,23 @@
+# Get_cred_from_envoriment_varible 
+this code will be store in lambada  
+
+
+import json
+import os 
+
+
+
+
+def lambda_handler(event, context):
+    user_name  = os.environ.get("user_name")
+    password = os.environ.get("password")
+    port = os.environ.get("port")
+    database = os.environ.get("database")
+    print('user_name = ', user_name )
+    print("Password = ",password)
+    print("prot =",port)
+    print('database='  ,database)
+
+
+#  Get_cred_from_config_file
+this code also store in lambda 
